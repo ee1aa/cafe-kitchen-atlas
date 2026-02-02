@@ -1,0 +1,76 @@
+@charset "UTF-8";
+/*
+利用規約・プライバシーポリシーのカラー(指定)
+■背景青：#d4dee0
+■背景白：#fff
+■タイトル茶：#705c5
+■アンダーライン：1pxで実線、カラーは#d4dee0
+*/
+
+/*************************
+ページ共通
+**************************/
+
+
+/*************************
+利用規約
+**************************/
+#tos {
+  background: #d4dee0;
+}
+
+#tos h2,
+#tos h3 #tos .ja-title {
+  color: #705c53;
+}
+
+.tos-content {
+  background-color: #fff;
+  padding: 40px;
+}
+
+h3 {
+  border-bottom: solid 1px #d4dee0;
+}
+
+.tos-box {
+  margin-bottom: 40px;
+}
+
+.tos-box ul {
+  padding-left: 20px;
+}
+
+/*************************
+プライバシーポリシー
+**************************/
+.privacy-front {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.privacy-list {
+  display: block flex;
+  flex-wrap: wrap;
+}
+
+.list-code {
+  width: 33%;
+}
+
+/*************************
+
+以下、スマホ用CSS
+
+**************************/
+@media screen and (max-width:768px) {
+  /*以下に適宜コードを追加。*/
+
+  .tos-content {
+    padding: 20px;
+  }
+
+  .list-code {
+    width: 100%;
+  }
+}
